@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://mettamind.ai/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tiendung/tiendung/main/assets/banner-mind-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tiendung/tiendung/main/assets/banner-mind-light.png">
-      <img alt="MettaMind — One mind, ten thousand agents" src="https://raw.githubusercontent.com/tiendung/tiendung/main/assets/banner-mind-light.png" width="680">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tiendung/tiendung/main/assets/banner-mind-dark.png?v=2">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tiendung/tiendung/main/assets/banner-mind-light.png?v=2">
+      <img alt="MettaMind — One mind, ten thousand agents" src="https://raw.githubusercontent.com/tiendung/tiendung/main/assets/banner-mind-light.png?v=2" width="560">
     </picture>
   </a>
 </p>
